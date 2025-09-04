@@ -1,0 +1,6 @@
+{
+  "cobblecap.level_cap.reached": "\u00A7cTu \u00A7e%s \u00A7cha alcanzado el Límite de Nivel de \u00A7e%d\u00A7c!",
+  "cobblecap.level_cap.updated": "\u00A7bCobbleCap\u00A78 ≫ \u00A7e%s\u00A7a ahora tiene un nuevo Límite de Nivel: \u00A7e%d\u00A7a. Anterior: \u00A7c%d\u00A7a.",
+  "cobblecap.level_cap.get": "\u00A7bCobbleCap\u00A78 ≫ El Límite de Nivel de \u00A7e%s\u00A7a es \u00A7e%d\u00A7a.",
+  "cobblecap.level_cap.yours": "\u00A7bCobbleCap\u00A78 ≫ \u00A7aTu Límite de Nivel es \u00A7e%d\u00A7a."
+}

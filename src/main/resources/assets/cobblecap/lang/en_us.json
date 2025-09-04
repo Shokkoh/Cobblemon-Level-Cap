@@ -1,0 +1,6 @@
+{
+  "cobblecap.level_cap.reached": "\u00A7cYour \u00A7e%s \u00A7chas reached the Level Cap of \u00A7e%d\u00A7c!",
+  "cobblecap.level_cap.updated": "\u00A7bCobbleCap\u00A78 ≫ \u00A7e%s\u00A7a's Level Cap has been updated to \u00A7e%d\u00A7a. Previous: \u00A7c%d\u00A7a.",
+  "cobblecap.level_cap.get": "\u00A7bCobbleCap\u00A78 ≫ \u00A7e%s\u00A7a's Level Cap is \u00A7e%d\u00A7a.",
+  "cobblecap.level_cap.yours": "\u00A7bCobbleCap\u00A78 ≫ \u00A7aYour Level Cap is \u00A7e%d\u00A7a."
+}
